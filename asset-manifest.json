@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/unicrazynail/static/css/main.9e3a679c.css",
+    "main.js": "/unicrazynail/static/js/main.50b63d7c.js",
+    "static/js/453.7d491c0f.chunk.js": "/unicrazynail/static/js/453.7d491c0f.chunk.js",
+    "static/media/KakaoTalk_20251211_162844584_01.jpg": "/unicrazynail/static/media/KakaoTalk_20251211_162844584_01.8e07d21cf162073412cc.jpg",
+    "static/media/index.cjs": "/unicrazynail/static/media/index.40079f6ed029e13c0bf8.cjs",
+    "static/media/logo.svg": "/unicrazynail/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "static/media/format.cjs": "/unicrazynail/static/media/format.57c9d8ba1324bdfab457.cjs",
+    "index.html": "/unicrazynail/index.html",
+    "main.9e3a679c.css.map": "/unicrazynail/static/css/main.9e3a679c.css.map",
+    "main.50b63d7c.js.map": "/unicrazynail/static/js/main.50b63d7c.js.map",
+    "453.7d491c0f.chunk.js.map": "/unicrazynail/static/js/453.7d491c0f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9e3a679c.css",
+    "static/js/main.50b63d7c.js"
+  ]
+}
